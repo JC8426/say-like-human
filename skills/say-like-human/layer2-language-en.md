@@ -1,6 +1,6 @@
 # 第二层：英文与通用语言层
 
-改英文文稿，或中英混合的通用文稿时读这一份。内容来自本仓库的 `natural-writing` 技能，正文未改动。改中文稿时以 [中文语言层](layer2-language-zh.md) 为主，本文件第 5 节的中文信号词只作提示。学术稿先读 [学术稿](layer2-academic.md)。
+改英文文稿，或中英混合的通用文稿时读这一份。改中文稿时以 [中文语言层](layer2-language-zh.md) 为主，本文件第 5 节的中文信号词只作提示。学术稿先读 [学术稿](layer2-academic.md)。
 
 Make prose read like a specific human wrote it — not a model averaging the
 internet. Use the language examples below as editing guidance. Scale the editing effort to the deliverable; no fixed pass count or score is required.
@@ -170,7 +170,7 @@ Naturalizing is editing prose, **not** changing facts. Never touch:
 - The truth value of any claim — do **not** fabricate specifics to "sound
   human." 不为"显得像人写的"而编造细节。
 
-For scientific manuscript normalization, use `scientific-writing-normalization` for terminology and claim auditing; its evidence-preservation requirements constrain stylistic changes. Flag scientific ambiguity instead of silently repairing it. Do not add its full manuscript workflow to an ordinary short prose edit.
+For a scientific manuscript, run the [academic layer](layer2-academic.md) first; its evidence-preservation requirements constrain stylistic changes. Flag scientific ambiguity instead of silently repairing it. Do not add the full academic workflow to an ordinary short prose edit.
 
 This keeps the skill on the right side of academic integrity: it improves how
 something reads, never what it asserts. (It is not a detector-evasion tool.)

@@ -1,8 +1,6 @@
-# Layer 2: Academic drafts (academic-dehedge 0.2)
+# Layer 2: Academic drafts
 
 Read this for a proposal, paper, thesis chapter or course report. It handles structure and commitments. After it, run the language layer that matches the draft: [Chinese](layer2-language-zh.md) or [English and general](layer2-language-en.md).
-
-Version 0.2. Changes from 0.1: patterns are judged by function, the contrast rule and the limitations rule are refined, deletion is separated from shortening, and the report covers only what the author must decide.
 
 ## What goes wrong
 
