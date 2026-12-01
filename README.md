@@ -1,5 +1,7 @@
 # Say Like Human · 说人话
 
+中文 · [English](README.en.md)
+
 这是一个给 AI 助手用的技能（skill）。装上之后，AI 回答问题时先给答案、再讲理由，汇报进度时说清楚做了什么和结果怎样；你让它改稿时，它只改表达，事实、数字和结论保持原样。
 
 它适用于 Codex、Claude Code 和 Claude，DeepSeek 可以用一份精简的提示词。不需要 API 密钥，也没有其他依赖。
