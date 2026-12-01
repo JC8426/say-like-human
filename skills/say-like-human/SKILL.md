@@ -1,5 +1,5 @@
 ---
-name: johnny-say-like-human
+name: say-like-human
 description: >-
   Say Like Human · 说人话。让 AI 的回答读得懂，让对外交付的文稿读着像人写的。
   两层：第一层管助手和 用户的日常对话、技术解释、进度与完成汇报；第二层管对外文稿的改稿，
@@ -46,6 +46,6 @@ description: >-
 
 ## 来源与许可
 
-- 第一层在 原有的 `johnny-conversation-style` 基础上，补充了 Hypo-Expression"沟通"操作中的规则。
+- 第一层结合了原有的对话规则与 Hypo-Expression 的“沟通”操作。
 - 第二层的中文语言层引用 Hypo-Expression 的核心原则和语言层；英文与通用语言层来自本仓库的 `natural-writing`；学术稿部分是 `academic-dehedge` 的 0.2 版。
 - [Hypo-Expression](https://github.com/HypoxanthineOvO/Hypo-Expression)（作者 HypoxanthineOvO，MIT 许可）1.3.0 版的技能目录原样保存在 [vendor/hypo-exp](vendor/hypo-exp/)，许可全文见 [vendor/hypo-exp/LICENSE](vendor/hypo-exp/LICENSE)，取用说明见 [vendor/VENDORED.md](vendor/VENDORED.md)。感谢原作者把这套判例整理出来并开源。

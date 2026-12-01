@@ -137,8 +137,7 @@ For PRDs, technical baselines and internal R&D records, use the applicable proje
 
 ## 7. Academic & grant writing / 学术与基金写作
 
-This is where over-formality reads most as AI. Johnny writes UAV-swarm / robotics
-papers, grants, and theses in EN + 中文 — tune for that.
+Apply these principles to papers, grants, and theses in English or Chinese. Keep the tone appropriate for the field.
 
 - **Use active voice when natural:** “We measured drift” / “我们测量了漂移”. Choose observation, inference or proof verbs from the evidence and original claim, not from the desired tone. “We show” and “我们证明” are not generic upgrades for “we observed”. Retain passive voice when the actor is unknown or irrelevant.
 - **Don't nominalize:** "we measured drift" > "the measurement of drift was

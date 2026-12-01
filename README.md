@@ -15,16 +15,16 @@
 在 macOS、Linux 或 WSL 的终端执行（首次安装）：
 
 ```sh
-git clone https://github.com/JC8426/johnny-say-like-human.git
-cd johnny-say-like-human
+git clone https://github.com/JC8426/say-like-human.git
+cd say-like-human
 mkdir -p "$HOME/.agents/skills"
-test ! -e "$HOME/.agents/skills/johnny-say-like-human" &&
-  cp -R skills/johnny-say-like-human "$HOME/.agents/skills/"
+test ! -e "$HOME/.agents/skills/say-like-human" &&
+  cp -R skills/say-like-human "$HOME/.agents/skills/"
 ```
 
-在 Codex 输入 `$johnny-say-like-human`，跟上任务。只想给一个项目用，就把目录放进该项目的 `.agents/skills/`。如果已经装过同名技能，先备份和比较再替换，别套出两层同名目录。技能没有出现在列表时，重新打开 Codex。
+在 Codex 输入 `$say-like-human`，跟上任务。只想给一个项目用，就把目录放进该项目的 `.agents/skills/`。如果已经装过同名技能，先备份和比较再替换，别套出两层同名目录。技能没有出现在列表时，重新打开 Codex。
 
-想让日常回复默认按这套规则写，可以把[常驻规则示例](skills/johnny-say-like-human/always-on.md)合并到自己的用户级 `~/.codex/AGENTS.md`。安装技能本身不会替你修改它。参见 [Codex 技能文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)。
+想让日常回复默认按这套规则写，可以把[常驻规则示例](skills/say-like-human/always-on.md)合并到自己的用户级 `~/.codex/AGENTS.md`。安装技能本身不会替你修改它。参见 [Codex 技能文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)。
 
 ## Claude
 
@@ -32,16 +32,16 @@ test ! -e "$HOME/.agents/skills/johnny-say-like-human" &&
 
 ```sh
 mkdir -p "$HOME/.claude/skills"
-test ! -e "$HOME/.claude/skills/johnny-say-like-human" &&
-  cp -R skills/johnny-say-like-human "$HOME/.claude/skills/"
+test ! -e "$HOME/.claude/skills/say-like-human" &&
+  cp -R skills/say-like-human "$HOME/.claude/skills/"
 ```
 
-用 `/johnny-say-like-human` 调用；只对当前项目用就放进项目的 `.claude/skills/`。可选：把常驻规则合并到 `~/.claude/CLAUDE.md`，把技能路径改成 `~/.claude/skills/johnny-say-like-human/`。参见 [Claude Code 技能文档](https://code.claude.com/docs/en/skills)。
+用 `/say-like-human` 调用；只对当前项目用就放进项目的 `.claude/skills/`。可选：把常驻规则合并到 `~/.claude/CLAUDE.md`，把技能路径改成 `~/.claude/skills/say-like-human/`。参见 [Claude Code 技能文档](https://code.claude.com/docs/en/skills)。
 
-**Claude 网页版：** 从仓库根目录生成只包含该技能的 ZIP：
+**Claude 网页版：** 下载[最新版本的技能 ZIP](https://github.com/JC8426/say-like-human/releases/latest/download/say-like-human.zip)，或从仓库根目录自行打包：
 
 ```sh
-(cd skills && zip -r ../johnny-say-like-human.zip johnny-say-like-human)
+(cd skills && zip -r ../say-like-human.zip say-like-human)
 ```
 
 在 Claude 的 **Customize → Skills → + Create skill → Upload a skill** 上传。若没有上传入口，请检查账号或组织是否启用了相关能力。不要上传 GitHub 自动生成的整个仓库 ZIP。[Claude 官方上传说明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)。
@@ -56,4 +56,4 @@ test ! -e "$HOME/.claude/skills/johnny-say-like-human" &&
 
 ## 来源与许可
 
-本仓库只包含 Say Like Human，不包含其他技能或现有的个人全局配置。项目由 [JC8426](https://github.com/JC8426) 维护。随附的 Hypo-Expression 1.3.0 适用[上游 MIT 许可](skills/johnny-say-like-human/vendor/hypo-exp/LICENSE)，详见[来源说明](skills/johnny-say-like-human/vendor/VENDORED.md)。该许可不自动适用于本仓库的其余内容；此仓库暂未为其余内容声明单独的开源许可证。
+本仓库只包含 Say Like Human，不包含其他技能或现有的个人全局配置。项目由 [JC8426](https://github.com/JC8426) 维护。随附的 Hypo-Expression 1.3.0 适用[上游 MIT 许可](skills/say-like-human/vendor/hypo-exp/LICENSE)，详见[来源说明](skills/say-like-human/vendor/VENDORED.md)。该许可不自动适用于本仓库的其余内容；此仓库暂未为其余内容声明单独的开源许可证。
