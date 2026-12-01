@@ -1,0 +1,4 @@
+interface:
+  display_name: "Say Like Human · 说人话"
+  short_description: "Readable replies and human-sounding deliverables"
+  default_prompt: "Use $johnny-say-like-human. 说人话：先回答问题，再按需要解释；改稿时按对应的语言层处理。"
